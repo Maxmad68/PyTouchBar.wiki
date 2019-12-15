@@ -1,4 +1,3 @@
-## Populate TouchBar
 To add items to the TouchBar, just use function `PyTouchBar.set_touchbar([item1, item2, ...])`<br>
 Items are all defined in `PyTouchBar.TouchBarItems`.<br>
 There are many items you can add, such as:

@@ -3,10 +3,10 @@ Items are all defined in `PyTouchBar.TouchBarItems`.<br>
 There are many items you can add, such as:
 * [Spaces](#Spaces)
 * [Labels](#Label)
-* [Buttons](#Buttons)
+* [Buttons](#Button)
 * [Color Picker](#ColorPicker)
 * [Slider](#Slider)
-* [Segmented Controls](#SegmentedControl)
+* [Segmented Controls](#SegmentedControls)
 * [Popovers](#Popover)
 
 
@@ -104,6 +104,51 @@ An item you can drag.
  - color (tuple) : The tint color of the slider. Formatted as (r, g, b, a) where values are decimal numbers between 0 and 1. You can use the color constants (<a href="https://github.com/Maxmad68/PyTouchBar/blob/master/README.md#color">see below</a>)
   - action (function) : The function that will be called when the user change the value of the slider
 ***
+
+## SegmentedControls
+Segmented Controls are groups of buttons, which can act like normal buttons, or to select one of them, or select several of them.<br>
+There are two ways to define Segmented Controls depending on the complexity of its items.<br>
+<br>
+**Easy way: With strings**<br>
+This is the best way to define the SegmentedControls if its controls are basic, if they just contains text.<br><br>
+
+    sc = PyTouchBar.TouchBarItems.SegmentedControls(controls = ["Hello","World","Foobar!"])
+
+![Example](http://madrau.fr/PyTouchBar-Github/tbsegmented1.png)
+
+**Complex way: With a list of Controls**<br>
+If the controls you want to show are more complexe than just showing text, (like having images, defined width,...), then you should create a [SegmentedControls.Control](#Controls) instance.<br>
+Note: You can define the SegmentedControls with both Control instances and string
+
+    control1 = PyTouchBar.TouchBarItems.SegmentedControls.Control(title = "Hello")
+    control2 = PyTouchBar.TouchBarItems.SegmentedControls.Control(title = "World", image = "~/MyImage.png")
+    sc = PyTouchBar.TouchBarItems.SegmentedControls(control = [control1, control2, "FooBar"])
+
+![Example](http://madrau.fr/PyTouchBar-Github/tbsegmented2.png)
+
+
+###### Parameters:
+ - controls ([String and/or SegmentedControls.Control) : Controls of the SegmentedControls
+ - type ([SegmentedControls.Type](#SegmentedControls.Type)): The type of segmented controls (select one control at a time, select multiple controls at a time, of just buttons)
+ - action (function) : The function that will be called when the user press/select a control
+
+##### Methods:
+ - sc.selectedItems() -> [SegmentedControls.Control] : When called, will return the list containing every selected controls
+
+#### Controls
+
+    control1 = PyTouchBar.TouchBarItems.SegmentedControls.Control(title = "Hello")
+
+###### Parameters:
+ - title (String or None, get & set) : The string that will be displayed in the button
+ - image (String or None) : A path to an image file that will be shown on the button
+ - width (Int or None) : The width of the control (in px)
+ - enabled (Bool) : Whether the control is selectable of not. If False, the button is gray.
+ - selected (Bool, get & set) : The state of the control selection.
+ - image_scale : The image scaling. Image scales are defined in constants (<a href="https://github.com/Maxmad68/PyTouchBar/blob/master/README.md#imagescale">see below</a>)
+
+***
+
 ## Popover
 
 A button that will show another TouchBar when clicked.
@@ -125,4 +170,3 @@ A button that will show another TouchBar when clicked.
  - popover.reload() : If the sub-TouchBar content is modified and the sub-TouchBar needs to be reloaded, this command will do so.
  - popover.open() : Open the popover
  - popover.close() : Close the popover
-

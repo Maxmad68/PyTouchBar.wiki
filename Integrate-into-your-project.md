@@ -4,12 +4,19 @@ To make your window "hosting" a TouchBar, you'll need to prepare the window with
 ### Tkinter
 If you are using Tkinter, you'll need to use this command:
 
-    ptb.prepare_tk_windows(window1, window2, ...)
+    PyTouchBar.prepare_tk_windows(window1, window2, ...)
     
 For example, a typical example would be:
 
     root = Tk()
-    ptb.prepare_tk_windows(root)
+    PyTouchBar.prepare_tk_windows(root)
+    lbl = Label(root, text="Button")
+    lbl.pack()
+    root.mainloop()
+
+Another way to use PyTouchBar with Tkinter, is to init a TouchBarTk instead of a Tk (it uses the same parameters than Tk()
+
+    root = PyTouchBar.TouchBarTk()
     lbl = Label(root, text="Button")
     lbl.pack()
     root.mainloop()
@@ -17,13 +24,13 @@ For example, a typical example would be:
 ### Pygame
 If you are using PyGame, you'll need to use this command just after setting the window parameters:
 
-     ptb.prepare_pygame()
+     PyTouchBar.prepare_pygame()
    
 For example, a typical example would be:
 
     pygame.init()
     surface = pygame.display.set_mode((100,200))
-    ptb.prepare_pygame()
+    PyTouchBar.prepare_pygame()
     pygame.display.set_caption('Title')
     
     while True:

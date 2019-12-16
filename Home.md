@@ -14,6 +14,6 @@ This "docs-wiki" aims to explain you on how to use the library.<br><br>
     -  <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Populate-TouchBar#Button">Buttons</a>
     -  <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Populate-TouchBar#ColorPicker">Color Picker</a>
     -  <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Populate-TouchBar#Slider">Slider</a>
-    -  <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Populate-TouchBar#SegmentedControl">Segmented Controls</a>
+    -  <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Populate-TouchBar#SegmentedControls">Segmented Controls</a>
     -  <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Populate-TouchBar#Popover">Popover</a>
   * <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants">Constants</a>

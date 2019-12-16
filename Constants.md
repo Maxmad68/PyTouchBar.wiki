@@ -44,9 +44,9 @@ PyTouchBar.ImageScale
 # Item Specific
 ## Segmented Controls Type
 PyTouchBar.TouchBarItems.SegmentedControls.Type
-* select_one
-* select_any
-* momentary
+* select_one (only one control can be selected at a time)
+* select_any (multiple controls can be selected at a time)
+* momentary (controls act like buttons)
 
 ## Color Picker Type
 PyTouchBar.TouchBarItems.ColorPicker.Type

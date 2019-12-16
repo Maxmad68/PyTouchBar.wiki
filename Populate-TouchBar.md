@@ -15,8 +15,8 @@ Example showing two labels:
 
     lbl1 = PyTouchBar.TouchBarItems.Label(text='Hello')
     space = TouchBarSpace.Flexible()
-	  lbl2 = TouchBarLabel(text='World')
-	  ptb.set_touchbar([lbl1, space, lbl2])
+    lbl2 = TouchBarLabel(text='World')
+    ptb.set_touchbar([lbl1, space, lbl2])
 
 
 ***
@@ -63,8 +63,8 @@ A button the user can click, that will call actions.
  - color (tuple or None, get & set) : The button background color. Formatted as (r, g, b, a) where values are decimal numbers between 0 and 1. You can use the <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#color">color constants</a>.
  - image (String or None, get & set) : A path to an image file that will be shown on the button
  - image_position (<a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#imageposiiton">ImagePosition</a>) : The position of the image relative to the title. Image positions are defined in constants.
- - image_scale (<a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#imagescale">ImageScale</a>: The image scaling. Image scales are defined in constants.
- - action (function) : The function that will be called when the user touchs the button
+ - image_scale (<a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#imagescale">ImageScale</a>) : The image scaling. Image scales are defined in constants.
+ - action (function taking button as argument) : The function that will be called when the user touchs the button
 
 ***
 ## ColorPicker
@@ -83,7 +83,7 @@ A color picker is a button, which open a color selector when pressed.
  - alpha (Bool) : True if user can select alpha value, False otherwise
  - type (<a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#color-picker-type">ColorPicker.Type</a>): The type of color picker. Color picker types are defined in constants.
  - image (String) : If type is ColorPickerType.image, you can define the image displayed in the color picker button by specifying this parameter. This is the path of an image file.
- - action (function) : The function that will be called when the user change the value of the color picker
+ - action (function taking ColorPicker as argument) : The function that will be called when the user change the value of the color picker
  - color (tuple, get & set) : You can retrieve and set the selected color by using or setting this variable. Formatted as (r, g, b, a) where values are decimal numbers between 0 and 1. You can use the <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#color">color constants</a>.
 
 ***
@@ -102,7 +102,7 @@ An item you can drag.
  - title (String) : The title of the slider, that will be displayed next to the slider
  - value (Float, get & set) : The default value as a decimal number between 0 and 1
  - color (tuple) : The tint color of the slider. Formatted as (r, g, b, a) where values are decimal numbers between 0 and 1. You can use the <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#color">color constants</a>.
-  - action (function) : The function that will be called when the user change the value of the slider
+  - action (function taking slider as argument) : The function that will be called when the user change the value of the slider
 ***
 
 ## SegmentedControls
@@ -130,7 +130,7 @@ Note: You can define the SegmentedControls with both Control instances and strin
 ###### Parameters:
  - controls ([String and/or SegmentedControls.Control) : Controls of the SegmentedControls
  - type (<a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#segmented-controls-type">SegmentedControls.Type</a>): The type of segmented controls (select one control at a time, select multiple controls at a time, of just buttons)
- - action (function) : The function that will be called when the user press/select a control
+ - action (function taking SC as argument) : The function that will be called when the user press/select a control
 
 ##### Methods:
  - sc.selectedItems() -> [SegmentedControls.Control] : When called, will return the list containing every selected controls

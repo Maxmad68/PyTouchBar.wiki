@@ -42,8 +42,8 @@ A label is an item showing text.
     
 ###### Parameters:
  - text (String, get & set) : The text to be shown on the label
- - text_color (tuple, get & set) : The color of the text to be shown as (r, g, b, a) where values are decimal numbers between 0 and 1. You can use the color constants (<a href="https://github.com/Maxmad68/PyTouchBar/blob/master/README.md#color">see below</a>)
- - alignment (get & set) : The alignment of the text in the label. Alignments are defined in constants (<a href="https://github.com/Maxmad68/PyTouchBar/blob/master/README.md#alignment">see below</a>)
+ - text_color (tuple, get & set) : The color of the text to be shown as (r, g, b, a) where values are decimal numbers between 0 and 1. You can use the <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#color">color constants</a>.
+ - alignment (<a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#alignment">Alignment</a>, get & set) : The alignment of the text in the label. Alignments are defined in constants.
  - font_name (String, get & set) : Default is Arial. The font name of the text to show
  - font_size (Int, get & set) : Default is 16. The font size of the text to show
 ***
@@ -60,10 +60,10 @@ A button the user can click, that will call actions.
     
 ###### Parameters:
  - title (String or None, get & set) : The string that will be displayed in the button
- - color (tuple or None, get & set) : The button background color. Formatted as (r, g, b, a) where values are decimal numbers between 0 and 1. You can use the color constants (<a href="https://github.com/Maxmad68/PyTouchBar/blob/master/README.md#color">see below</a>)
+ - color (tuple or None, get & set) : The button background color. Formatted as (r, g, b, a) where values are decimal numbers between 0 and 1. You can use the <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#color">color constants</a>.
  - image (String or None, get & set) : A path to an image file that will be shown on the button
- - image_position : The position of the image relative to the title. Image positions are defined in constants (<a href="https://github.com/Maxmad68/PyTouchBar/blob/master/README.md#imageposition">see below</a>)
- - image_scale : The image scaling. Image scales are defined in constants (<a href="https://github.com/Maxmad68/PyTouchBar/blob/master/README.md#imagescale">see below</a>)
+ - image_position (<a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#imageposiiton">ImagePosition</a>) : The position of the image relative to the title. Image positions are defined in constants.
+ - image_scale (<a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#imagescale">ImageScale</a>: The image scaling. Image scales are defined in constants.
  - action (function) : The function that will be called when the user touchs the button
 
 ***
@@ -81,10 +81,10 @@ A color picker is a button, which open a color selector when pressed.
     
 ###### Parameters:
  - alpha (Bool) : True if user can select alpha value, False otherwise
- - type ([ColorPicker.Type](#ColorPicker.Type)): The type of color picker. Color picker types are defined in constants.
+ - type (<a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#color-picker-type">ColorPicker.Type</a>): The type of color picker. Color picker types are defined in constants.
  - image (String) : If type is ColorPickerType.image, you can define the image displayed in the color picker button by specifying this parameter. This is the path of an image file.
  - action (function) : The function that will be called when the user change the value of the color picker
- - color (tuple, get & set) : You can retrieve and set the selected color by using or setting this variable. Formatted as (r, g, b, a) where values are decimal numbers between 0 and 1. You can use the color constants.
+ - color (tuple, get & set) : You can retrieve and set the selected color by using or setting this variable. Formatted as (r, g, b, a) where values are decimal numbers between 0 and 1. You can use the <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#color">color constants</a>.
 
 ***
 
@@ -101,7 +101,7 @@ An item you can drag.
 ###### Parameters:
  - title (String) : The title of the slider, that will be displayed next to the slider
  - value (Float, get & set) : The default value as a decimal number between 0 and 1
- - color (tuple) : The tint color of the slider. Formatted as (r, g, b, a) where values are decimal numbers between 0 and 1. You can use the color constants (<a href="https://github.com/Maxmad68/PyTouchBar/blob/master/README.md#color">see below</a>)
+ - color (tuple) : The tint color of the slider. Formatted as (r, g, b, a) where values are decimal numbers between 0 and 1. You can use the <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#color">color constants</a>.
   - action (function) : The function that will be called when the user change the value of the slider
 ***
 
@@ -129,7 +129,7 @@ Note: You can define the SegmentedControls with both Control instances and strin
 
 ###### Parameters:
  - controls ([String and/or SegmentedControls.Control) : Controls of the SegmentedControls
- - type ([SegmentedControls.Type](#SegmentedControls.Type)): The type of segmented controls (select one control at a time, select multiple controls at a time, of just buttons)
+ - type (<a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#segmented-controls-type">SegmentedControls.Type</a>): The type of segmented controls (select one control at a time, select multiple controls at a time, of just buttons)
  - action (function) : The function that will be called when the user press/select a control
 
 ##### Methods:
@@ -145,7 +145,7 @@ Note: You can define the SegmentedControls with both Control instances and strin
  - width (Int or None) : The width of the control (in px)
  - enabled (Bool) : Whether the control is selectable of not. If False, the button is gray.
  - selected (Bool, get & set) : The state of the control selection.
- - image_scale : The image scaling. Image scales are defined in constants (<a href="https://github.com/Maxmad68/PyTouchBar/blob/master/README.md#imagescale">see below</a>)
+ - image_scale (<a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#imagescale">ImageScale</a>) : The image scaling. Image scales are defined in constants.
 
 ***
 

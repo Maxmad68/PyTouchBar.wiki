@@ -1,5 +1,9 @@
 Currently, PyTouchBar is compatible only with Tkinter and Pygame.
-To make your window "hosting" a TouchBar, you'll need to prepare the window with the following command, depending on the graphic module you are using:
+To make your window "hosting" a TouchBar, you'll need to prepare the window with the following command, depending on the graphic module you are using.
+
+At this point, the window is ready to host a TouchBar, but the TouchBar is still empty.
+
+We will see on the next page how to add items in it.
 
 ### Tkinter
 If you are using Tkinter, you'll need to use this command:
@@ -38,3 +42,5 @@ For example, a typical example would be:
 			  if event.type == pygame.QUIT:
 				  pygame.quit()
 				  break
+
+

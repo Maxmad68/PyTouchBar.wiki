@@ -17,3 +17,5 @@ This "docs-wiki" aims to explain you on how to use the library.<br><br>
     -  <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Populate-TouchBar#SegmentedControls">Segmented Controls</a>
     -  <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Populate-TouchBar#Popover">Popover</a>
   * <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants">Constants</a>
+  * <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Haptic-Feedback">Haptic Feedback</a>
+

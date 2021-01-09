@@ -20,7 +20,7 @@ When you initialize a TouchBarItem, you provide some parameters ("text" for a La
 
 * id (string) : Identifier for the item: same as for the TouchBar Identifier, the id is a string that will be used to save the position of the item. By default, they are generated randomly at each run, but if the item position should be saved, it should be a fixed value.
 * customization_label (string) : The title of the item in the customization palette (not for Space items!).
-* customization_mode (PyTouchBar.CustomizationMode) : How the item should be customizable by the user.
+* customization_mode ([PyTouchBar.CustomizationMode](https://github.com/Maxmad68/PyTouchBar/wiki/Constants#CustomizationMode)) : How the item should be customizable by the user.
 
 Items used in the example image were inited like this:
 

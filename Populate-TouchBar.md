@@ -109,8 +109,8 @@ An item you can drag to choose a numeric value
 ## Stepper
 An item that allows you to select a numeric value (macOS 10.15 +)
 
-    def function(slider):
-      print ('Value:', slider)
+    def function(stepper):
+      print ('Value:', stepper.value)
 
     slider = PyTouchBar.TouchBarItems.Stepper(min = 0, max = 100, action = function)
     

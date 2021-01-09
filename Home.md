@@ -19,7 +19,7 @@ This "docs-wiki" aims to explain you on how to use the library.<br><br>
     -  <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Populate-TouchBar#Popover">Popover</a>
   * <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants">Constants</a>
   * <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Set-Escape-Key">Change esc key</a>
-  * <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Set-Escape-Key">User Customization</a>
-  * <a href="https://github.com/Maxmad68/PyTouchBar/wiki/User-customization">Haptic Feedback</a>
+  * <a href="https://github.com/Maxmad68/PyTouchBar/wiki/User-customization">User Customization</a>
+  * <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Haptic-Feedback">Haptic Feedback</a>
 
 

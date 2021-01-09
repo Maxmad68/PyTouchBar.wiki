@@ -6,6 +6,7 @@ There are many items you can add, such as:
 * [Buttons](#Button)
 * [Color Picker](#ColorPicker)
 * [Slider](#Slider)
+* [Stepper](#Stepper)
 * [Segmented Controls](#SegmentedControls)
 * [Popovers](#Popover)
 
@@ -89,7 +90,7 @@ A color picker is a button, which open a color selector when pressed.
 ***
 
 ## Slider
-An item you can drag.
+An item you can drag to choose a numeric value
 
     def function(slider):
       print ('Value:', slider.value * 100)
@@ -103,6 +104,24 @@ An item you can drag.
  - value (Float, get & set) : The default value as a decimal number between 0 and 1
  - color (tuple) : The tint color of the slider. Formatted as (r, g, b, a) where values are decimal numbers between 0 and 1. You can use the <a href="https://github.com/Maxmad68/PyTouchBar/wiki/Constants#color">color constants</a>.
   - action (function taking slider as argument) : The function that will be called when the user change the value of the slider
+***
+
+## Stepper
+An item that allows you to select a numeric value (macOS 10.15 +)
+
+    def function(slider):
+      print ('Value:', slider)
+
+    slider = PyTouchBar.TouchBarItems.Stepper(min = 0, max = 100, action = function)
+    
+![Example](http://madrau.fr/PyTouchBar-Github/tbstepper.png)
+    
+###### Parameters:
+ - min (Float, get & set) : The minimum value of the stepper
+ - max (Float, get & set) : The maximum value of the stepper
+ - step (Float, get & set) : Increment value
+ - value (Float, get & set) : Current selected value
+ - action (function taking slider as argument) : The function that will be called when the user change the value of the slider
 ***
 
 ## SegmentedControls

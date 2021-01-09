@@ -39,6 +39,17 @@ PyTouchBar.ImageScale
 * justified
 * natural
 
+## CustomizationMode
+* none
+* allowed
+* required
+<br>
+| CustomizationMode. | Add / Move | Remove |
+|--------------------|------------|--------|
+| none               | No         | Yes    |
+| allowed            | Yes        | Yes    |
+| required           | No         | No     |
+
 ***
 
 # Item Specific

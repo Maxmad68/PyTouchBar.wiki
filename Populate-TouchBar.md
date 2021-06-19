@@ -141,7 +141,7 @@ Note: You can define the SegmentedControls with both Control instances and strin
 
     control1 = PyTouchBar.TouchBarItems.SegmentedControls.Control(title = "Hello")
     control2 = PyTouchBar.TouchBarItems.SegmentedControls.Control(title = "World", image = "~/MyImage.png")
-    sc = PyTouchBar.TouchBarItems.SegmentedControls(control = [control1, control2, "FooBar"])
+    sc = PyTouchBar.TouchBarItems.SegmentedControls(controls = [control1, control2, "FooBar"])
 
 ![Example](http://madrau.fr/PyTouchBar-Github/tbsegmented2.png)
 

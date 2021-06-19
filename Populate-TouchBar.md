@@ -16,7 +16,7 @@ Example showing two labels:
 
     lbl1 = PyTouchBar.TouchBarItems.Label(text='Hello')
     space = TouchBarSpace.Flexible()
-    lbl2 = TouchBarLabel(text='World')
+    lbl2 = PyTouchBar.TouchBarItems.Label(text='World')
     ptb.set_touchbar([lbl1, space, lbl2])
 
 

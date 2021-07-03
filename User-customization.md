@@ -41,12 +41,14 @@ The second way is to use the "Customize TouchBar" menu. This menu is not shown b
 
     PyTouchBar.set_customization_identifier("com.madrau.PyTouchBar.touchbar", menu = True)
 
-## 4) Add items not to "Default Set"
+## 4) Add items to "Default Set"
 
 By default, when you add items to the TouchBar with the set_touchbar function, the items will be placed in the "Default Set". If you want to create a TouchBar item that is not in the Default Set, but could be placed by the user, add them to the "define" parameter
 
 
     ptb.set_touchbar([button, space, slider], define = [stepper])
+
+With this code, the TouchBar will by default show the button, the space and the slider. But if the user opens the Customization Palette, he will also see the stepper, that he could add to the TouchBar.
 
 ***
 
